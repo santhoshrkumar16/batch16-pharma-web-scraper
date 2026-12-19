@@ -1,0 +1,16 @@
+# Configuration and credentials
+config/settings.ini
+.env
+
+# Logs
+logs/*.log
+
+# Generated output
+output/*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
